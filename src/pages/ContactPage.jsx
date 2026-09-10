@@ -2,7 +2,6 @@ import React, { useState , useEffect} from 'react';
 import IDCard from '../components/IDCard';
 import Footer from '../components/UI/Footer'; // <--- IMPORTIEREN
 import './pagescss/ContactPage.css';
-import EmailLink from '../components/EmailLink';
 
 const ContactPage = ({ onNavigate }) => { // onNavigate prop empfangen für den Footer Link
   const [status, setStatus] = useState("idle");
@@ -79,7 +78,6 @@ const ContactPage = ({ onNavigate }) => { // onNavigate prop empfangen für den 
                 Thanks for reaching out!
             </p>
           )}
-          <EmailLink/>
         </form>
       </div>
 
