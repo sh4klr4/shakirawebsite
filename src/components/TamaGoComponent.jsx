@@ -89,7 +89,7 @@ const TamaGoComponent = () => {
                 </div>
                 <div className="asset-bottom">
                    <video src={startVideo} type="video/mp4" className="tamago-phone-media" 
-                   autoPlay loop muted playsInline preload="metadata"/>
+                   controls muted playsInline preload="metadata" onClick={(e) => e.stopPropagation()}/>
                 </div>
             </div>
           </div>
@@ -100,7 +100,7 @@ const TamaGoComponent = () => {
              </div>
              <div className="grid-cell centered">
                 <video src={friendVideo} type="video/mp4" className="tamago-phone-media" 
-                autoPlay loop muted playsInline preload="metadata"/>
+                controls muted playsInline preload="metadata" onClick={(e) => e.stopPropagation()}/>
              </div>
              <div className="grid-cell centered">
                 <img src={routeUi} alt="Stats Screen 2" className="tamago-phone-media" loading="lazy" decoding="async"/>

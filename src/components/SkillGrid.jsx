@@ -17,26 +17,27 @@ import VisualStudio from '../assets/images/skilllogo/visualstudio.png';
 import Python from '../assets/images/skilllogo/Python.png';
 import ReactLogo from '../assets/images/skilllogo/React.png';
 import Unreal from '../assets/images/skilllogo/unreal.svg';
-import TypeScript from '../assets/images/skilllogo/TypeScript.png';
+import Rive from '../assets/images/skilllogo/Rive.png';
+import ComfyUI from '../assets/images/skilllogo/ComfyUI.svg';
 
 const SkillGrid = () => {
   
   const skills = [
+    { name: 'Github', img: Github },
+    { name: 'Figma', img: Figma },
+    { name: 'VisualStudio', img: VisualStudio },
     { name: 'Java', img: Java },
     { name: 'Csharp', img: Csharp },
+    { name: 'ComfyUI', img: ComfyUI },
+    { name: 'Rive', img: Rive },
+    { name: 'Unreal', img: Unreal },
+    { name: 'Unity', img: Unity },
+    { name: 'Blender', img: Blender },
     { name: 'Adobe', img: Adobe },
     { name: 'Python', img: Python },
     { name: 'React', img: ReactLogo },
-    { name: 'Unreal', img: Unreal },
     { name: 'HTML', img: HTML },
-    { name: 'CSS', img: css },
     { name: 'JavaScript', img: JavaScript },
-    { name: 'TypeScript', img: TypeScript },
-    { name: 'Unity', img: Unity },
-    { name: 'Github', img: Github },
-    { name: 'Figma', img: Figma },
-    { name: 'Blender', img: Blender },
-    { name: 'VisualStudio', img: VisualStudio },
   ];
 
   const containerVariants = {
@@ -76,7 +77,11 @@ const SkillGrid = () => {
             src={skill.img} 
             alt={skill.name} 
             title={skill.name} 
-            className={`skill-icon ${skill.name === 'Figma' ? 'figma-icon' : ''}`}
+            className={`skill-icon ${
+              skill.name === 'Figma' ? 'figma-icon' : ''
+            } ${
+              skill.name === 'ComfyUI' ? 'comfyui-icon' : ''
+            }`}
             decoding="async"
           />
         </motion.div>

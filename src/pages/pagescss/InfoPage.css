@@ -134,6 +134,11 @@
     transition: filter 0.3s ease, opacity 0.3s ease;
 }
 
+.company-logo.bmw-logo {
+    max-height: 100%; /* Restricts the round BMW logo height to match the visual weight of MTU/Nokia */
+    width: auto;
+}
+
 .job-header {
     height: 100px; 
     display: flex;
@@ -260,6 +265,11 @@
     max-width: 110px;
 }
 
+/* ComfyUI vergrößern */
+.comfyui-icon {
+    transform: scale(1.3); /* Vergrößert das Logo um 30% */
+}
+
 /* --- MOBILE OPTIMIERUNG --- */
 @media (max-width: 768px) {
     .section-wrapper {
@@ -356,4 +366,5 @@
     .figma-icon {
         max-width: 40px !important;
     }
+
 }

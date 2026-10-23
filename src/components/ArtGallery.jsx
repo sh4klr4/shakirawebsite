@@ -44,11 +44,6 @@ const ArtGallery = () => {
       
       <style>
         {`
-          @keyframes infiniteScroll {
-            0% { transform: translateX(0%); }
-            100% { transform: translateX(-33.3333%); } 
-          }
-
           .gallery-img {
             transition: transform 0.3s ease;
           }
@@ -89,25 +84,20 @@ const ArtGallery = () => {
         </div>
       )}
 
-      <div style={styles.marqueeTrack}>
-        {loopSets.map((setNum) => (
-          <div key={setNum} style={styles.gridBlock}>
-            {singleGridSet.map((item, index) => (
-              <GalleryItem 
-                key={`${setNum}-${index}`} 
-                item={item} 
-                index={index}
-                onClick={() => openModal(item)}
-              />
-            ))}
-          </div>
+      <div style={styles.gridContainer}>
+        {myImages.map((item, index) => (
+          <GalleryItem 
+            key={index} 
+            item={item} 
+            onClick={() => openModal(item)}
+          />
         ))}
       </div>
     </div>
   );
 };
 
-const GalleryItem = ({ item, index, onClick }) => (
+const GalleryItem = ({ item, onClick }) => (
   <div style={styles.cellWrapper}>
     {item && (
       <img 
@@ -116,8 +106,8 @@ const GalleryItem = ({ item, index, onClick }) => (
         className="gallery-img"
         style={styles.artworkImage}
         onClick={onClick}
-        loading="lazy"      /* Optimierung für den Arbeitsspeicher */
-        decoding="async"    /* Optimierung für die CPU-Last */
+        loading="lazy"
+        decoding="async"
       />
     )}
   </div>
@@ -130,16 +120,21 @@ const styles = {
     height: '90vh',
     overflow: 'hidden',
     display: 'flex',
-    alignItems: 'center',
+    justifyContent: 'center', /* Horizontally centers the grid */
+    alignItems: 'center',     /* Vertically centers the grid */
     backgroundColor: 'transparent',
   },
 
-  marqueeTrack: {
-    display: 'flex',
-    width: 'max-content', 
-    gap: '20px', 
-    animation: 'infiniteScroll 45s linear infinite', 
-    willChange: 'transform',
+  /* Added gridContainer with explicit dimensions for each cell */
+  gridContainer: {
+    display: 'grid',
+    gridTemplateColumns: 'repeat(5, 1fr)', 
+    gap: 'clamp(24px, 3vw, 64px)', 
+    width: '84vw',             /* Spannt das Grid exakt passend zu deinen Markern auf */
+    maxWidth: '1600px',        /* Verhindert extremes Ausfransen auf 4K-Screens */
+    alignItems: 'center',
+    justifyContent: 'center',
+    zIndex: 1,
   },
 
   gridBlock: {
@@ -153,8 +148,10 @@ const styles = {
   cellWrapper: {
     position: 'relative', 
     width: '100%',
-    height: '100%',
-    overflow: 'hidden', 
+    aspectRatio: '3 / 4',      /* Klassisches Galerie-Hochformat */
+    display: 'flex',
+    justifyContent: 'center',
+    alignItems: 'center',
   },
 
   artworkImage: {

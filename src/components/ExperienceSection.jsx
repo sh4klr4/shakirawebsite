@@ -1,14 +1,28 @@
 import React, { useEffect, useRef, useState } from 'react';
 import '../pages/pagescss/InfoPage.css'; 
+import bmwLogo from '../assets/images/infoimages/BMW_logo.svg';
 import logo1 from '../assets/images/infoimages/MTULogo.png';
 import logo2 from '../assets/images/infoimages/NokiaLogo.png';
 
 const experienceData = [
   {
+    id: 'bmw',
+    company: 'BMW',
+    role: 'User Experience & Interaction Design Intern',
+    date: 'August 2026 – January 2027',
+    location: 'Munich, Germany',
+    logo: bmwLogo,
+    bullets: [
+      'Developing interactive UI/UX prototypes using Rive, Unreal Engine and Figma to deliver production-ready design assets and tangible prototypes.',
+      'Evaluating design-enabling technologies to streamline workflows and enable faster technical implementation.',
+      'Collaborating cross-functionally with Design, Software Development, Usability, and E/E teams to identify technological needs and enable faster prototyping.'
+    ]
+  },
+  {
     id: 'mtu',
     company: 'MTU Aero Engines',
     role: 'Operations Engineer Working Student',
-    date: 'October 2025 – Present',
+    date: 'October 2025 – July 2026',
     location: 'Munich, Germany',
     logo: logo1,
     bullets: [
@@ -22,7 +36,7 @@ const experienceData = [
     id: 'nokia',
     company: 'Nokia',
     role: 'Applied Research & Development Engineer Intern',
-    date: 'March – September 2024',
+    date: 'March 2024 – September 2024',
     location: 'Vimercate, Italy',
     logo: logo2,
     bullets: [
@@ -40,6 +54,20 @@ const ExperienceSection = () => {
     const [showCards, setShowCards] = useState(false);
 
     useEffect(() => {
+        // Simple Intersection Observer to trigger fade-in sequence
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.isIntersecting) {
+                    setShowCards(true);
+                }
+            },
+            { threshold: 0.1 }
+        );
+
+        if (sectionRef.current) {
+            observer.observe(sectionRef.current);
+        }
+
         const handleScroll = () => {
           if (!sectionRef.current || !titleRef.current) return;
 
@@ -50,12 +78,17 @@ const ExperienceSection = () => {
 
           titleRef.current.style.transform = `scale(${0.6 + (0.4 * progress)})`;
           titleRef.current.style.opacity = progress;
-
       };
 
         window.addEventListener('scroll', handleScroll);
         handleScroll();
-        return () => window.removeEventListener('scroll', handleScroll);
+        
+        return () => {
+            window.removeEventListener('scroll', handleScroll);
+            if (sectionRef.current) {
+                observer.unobserve(sectionRef.current);
+            }
+        };
     }, []);
 
     return (
@@ -72,7 +105,13 @@ const ExperienceSection = () => {
                         style={{ animationDelay: showCards ? `${index * 0.15}s` : '0s' }}
                     >
                         <div className="logo-wrapper">
-                            <img src={job.logo} alt="logo" className="company-logo" loading="lazy" decoding="async"/>
+                            <img 
+                                src={job.logo} 
+                                alt={`${job.company} logo`} 
+                                className={`company-logo ${job.id === 'bmw' ? 'bmw-logo' : ''}`} 
+                                loading="lazy" 
+                                decoding="async"
+                            />
                         </div>
                         <div className="content-wrapper">
                             <div className="job-header">

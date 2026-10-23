@@ -43,9 +43,8 @@ const BMWComponent = () => {
           
           <div className="bmw-intro-text">
             <p>
-              Developed an Infotainment UI for the BMW i3 Neue Klasse with two modes active and sleep, as well as
-              real-time vehicle color customization. 
-              Additionally, made and staged a short cinematic sequence using Unreal's Sequencer.
+              Developed an infotainment UI for the BMW i3 Neue Klasse as a design challenge for my internship application. 
+              Additionally, created and staged a short cinematic sequence using Unreal Engine's Sequencer.
             </p>
           </div>
 
@@ -80,11 +79,11 @@ const BMWComponent = () => {
             <div className="bmw-media-wrapper">
                 <video 
                     className="bmw-full-width-media" 
-                    autoPlay 
-                    loop 
+                    controls 
                     muted 
                     playsInline
                     preload="metadata"
+                    onClick={(e) => e.stopPropagation()}
                 >
                     <source src={carsleeptoawake} type="video/mp4" />
                 </video>
@@ -128,11 +127,11 @@ const BMWComponent = () => {
             <div className="bmw-media-wrapper">
                 <video 
                     className="bmw-full-width-media" 
-                    autoPlay 
-                    loop 
+                    controls 
                     muted 
                     playsInline
                     preload="metadata"
+                    onClick={(e) => e.stopPropagation()}
                 >
                     <source src={carcolor} type="video/mp4" />
                 </video>
@@ -155,11 +154,11 @@ const BMWComponent = () => {
             <div className="bmw-media-wrapper">
                 <video 
                     className="bmw-full-width-media" 
-                    autoPlay 
-                    loop 
+                    controls 
                     muted 
                     playsInline
                     preload="metadata"
+                    onClick={(e) => e.stopPropagation()}
                 >
                     <source src={cardrive} type="video/mp4" />
                 </video>

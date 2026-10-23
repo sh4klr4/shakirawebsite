@@ -5,15 +5,27 @@ import logo4 from '../assets/images/infoimages/TUMLogo.png';
 
 const educationData = [
   {
+    id: 'lmu-master',
+    company: 'LMU Munich',
+    role: 'M.Sc. Human-Computer-Interaction',
+    date: 'October 2026 – Present',
+    location: 'Munich, Germany',
+    logo: logo3, 
+    bullets: [
+      'Focus & Scope: Combining User Experience, Informatics, Psychology, and Design to create intuitive, human-centered systems.',
+      'Advanced Research: Exploring interaction techniques, multimodal interfaces, and user evaluation methodologies.'
+    ]
+  },
+  {
     id: 'lmu',
     company: 'LMU Munich',
     role: 'B.Sc. Media Informatics',
-    date: 'October 2022 – Present (7th Semester)',
+    date: 'October 2022 – December 2026',
     location: 'Munich, Germany',
     logo: logo3, 
     bullets: [
       'Core Curriculum (80%): Deep dive into Computer Science fundamentals including Software Engineering, Data Structures, Algorithms, and Database Systems.',
-      'Specialization (20%): Focused on Human-Computer Interaction (HCI) and User Experience Design, bridging the gap between code and psychology.',
+      'Specialization (20%): Focused on Human-Computer-Interaction (HCI) and User Experience Design, bridging the gap between code and psychology.',
       'Practical Projects: Development of machine learning projects, multiplayer games, interactive web applications and high-fidelity prototypes using Java, React, Figma, and Python.'
     ]
   },
@@ -63,7 +75,6 @@ const EducationSection = () => {
                 <p ref={titleRef} className="section-title-sticky">Education</p>
             </div>
             
-            {/* Klasse auf experience-container geändert, damit die 75vw aus deinem CSS greifen */}
             <div className="experience-container">
                 {educationData.map((school, index) => (
                     <div 
@@ -72,7 +83,7 @@ const EducationSection = () => {
                         style={{ animationDelay: showCards ? `${index * 0.15}s` : '0s' }}
                     >
                         <div className="logo-wrapper">
-                            <img src={school.logo} alt="logo" className="company-logo" loading="lazy" decoding="async"/>
+                            <img src={school.logo} alt={`${school.company} logo`} className="company-logo" loading="lazy" decoding="async"/>
                         </div>
                         <div className="content-wrapper">
                             <div className="job-header">

@@ -40,7 +40,7 @@ const MetahumanComponent = () => {
             <p>
               Implemented Emotional Mirroring within a Metahuman in Unreal Engine using 
               Python and the Google Mediapipe that analyzes my facial expressions and translates 
-              it to Unreal. (WIP)
+              it to Unreal. 
             </p>
           </div>
 
@@ -56,11 +56,11 @@ const MetahumanComponent = () => {
             <div className="video-wrapper">
                 <video 
                     className="full-width-video" 
-                    autoPlay 
-                    loop 
+                    controls 
                     muted 
                     playsInline
                     preload="metadata"
+                    onClick={(e) => e.stopPropagation()}
                 >
                     <source src={emotionmirror} type="video/mp4" />
                 </video>
@@ -68,17 +68,7 @@ const MetahumanComponent = () => {
             
             <div className="ca-text-block">
               <p>
-                This research project explores the growing cybersecurity threats in virtual 
-                reality by investigating how easily people can be manipulated 
-                by AI-driven avatars. Specifically, the study looks at advanced 
-                "social engineering" attacks where a highly realistic virtual character 
-                uses real-time facial tracking to read and mirror a user's emotions 
-                during a conversation. Through a simulated professional interaction, 
-                the experiment measures how this artificial empathy builds trust and 
-                lowers a person's natural skepticism. Ultimately, the goal is to quantify 
-                how successful these emotionally intelligent, fake avatars are at secretly 
-                extracting sensitive personal information and credentials from unsuspecting 
-                users in immersive digital environments.
+                
               </p>
             </div>
           </div>

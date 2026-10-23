@@ -88,11 +88,11 @@ const PhysioComponent = () => {
           <div className="video-wrapper">
             <video 
               className="full-width-video" 
-              autoPlay 
-              loop 
+              controls 
               muted 
               playsInline
               preload="metadata"
+              onClick={(e) => e.stopPropagation()}
             >
                <source src={scrollVideo} type="video/mp4" />
             </video>
