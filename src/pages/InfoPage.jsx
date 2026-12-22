@@ -15,10 +15,8 @@ const InfoPage = () => {
                 <BlurFadeWrapper className='description-rt'>
                     I'm Shakira Bassl and interested<br/>
                     in the intersection of technology <br/>
-                    and design. I have 6+ years of<br/>
-                    coding experience, am passionate <br/>
-                    about art, fashion, UI/UX, 3D design. Also <br/>
-                    always looking for my next challenge.<br/>
+                    and design. I am passionate about art,<br/>
+                    fashion, UI/UX, 3D design. <br/>
                     Let's connect!
                 </BlurFadeWrapper>
                 
