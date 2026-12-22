@@ -72,16 +72,14 @@
 }
 
 .tamago-subtitle {
-  /* Min: 18px, Preferred: 1.2vw, Max: 24px */
-  font-size: clamp(18px, 1.2vw, 24px); 
+  font-size: clamp(18px, 1.4vw, 24px); 
   color: #787878;
   font-weight: 300;
   display: block;
 }
 
 .tamago-intro-text p {
-  /* Min: 16px, Preferred: 1.1vw, Max: 20px */
-  font-size: clamp(16px, 1.0vw, 20px);
+  font-size: clamp(16px, 1.2vw, 20px);
   color: #787878;
   line-height: 1.6;
   margin: 0;
@@ -247,7 +245,7 @@
 }
 
 .footer-text-container p {
-    font-size: clamp(16px, 1.0vw, 20px);
+    font-size: clamp(16px, 1.2vw, 20px);
     color: #787878;
     line-height: 1.6;
     text-align: left; 

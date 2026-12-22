@@ -131,7 +131,7 @@
 }
 .desc-text {
   color: #787878;                  
-  font-size: clamp(16px, 1.0vw, 22px);        
+  font-size: clamp(16px, 1.2vw, 22px);        
   letter-spacing: 2px;
 }
 

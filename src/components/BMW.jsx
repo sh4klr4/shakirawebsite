@@ -92,34 +92,11 @@ const BMWComponent = () => {
             {/* 4. Text: UI Explanation */}
             <div className="bmw-text-block">
               <p>
-                To optimize the user experience and reduce visual distraction, I designed a 
-                responsive infotainment interface in Figma and animated it in Rive. 
-                During periods of inactivity, the system transitions into a minimal 
-                "sleep mode," displaying only essential information, like a personalized greeting,
-                 a compact media player and a battery widget. This widget provides crucial information 
-                 at a glance, such as estimated charging time and remaining range.
-              </p>
-            </div>
-
-            {/* 3. Bild: Active Mode UI (Neu) */}
-            <div className="bmw-media-wrapper">
-                <img 
-                    src={caruiactive} 
-                    alt="Car UI Active" 
-                    className="bmw-full-width-media"
-                />
-            </div>
-                
-            {/* 4. Text: UI Explanation */}
-            <div className="bmw-text-block">
-              <p>
-                The Active Mode serves as the primary dashboard, 
-                centered around a prominent 3D representation of the vehicle. 
-                Designed for safe and intuitive interaction, the layout prioritizes 
-                immediate access to essential features. Quick-action widgets for navigation 
-                and media playback are anchored to the driver's side for easy reach, while a 
-                persistent bottom dock provides seamless access to core applications alongside 
-                dual-zone climate controls.
+                Designed in Figma and animated in Rive, the responsive infotainment
+                interface reduces visual distraction with two modes: a minimal sleep mode
+                showing only a greeting, compact media player, and battery/range status, and
+                an active mode centered around a 3D vehicle view with driver-side quick
+                actions, dual-zone climate controls, and a persistent app dock.
               </p>
             </div>
 

@@ -21,7 +21,7 @@ const UIUXPage = () => {
         </BlurFadeWrapper>
 
         <BlurFadeWrapper className='description-caption-lbt'>
-          [Website designed in Figma]
+          [Website UI designed in Figma]
         </BlurFadeWrapper>
       </div>
         <BMWComponent/>
