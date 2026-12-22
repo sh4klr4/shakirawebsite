@@ -39,7 +39,7 @@
 
 /* Der Container, der den Titel hält */
 .sticky-title-container {
-    position: sticky;
+    position: relative;
     top: 2vh; /* Ganz oben */
     width: 100%; /* WICHTIG: Muss 100% der Sektion einnehmen */
     height: 150px; 
