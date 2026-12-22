@@ -23,14 +23,20 @@
 
 /* ---------------- BASIS LAYOUT ---------------- */
 /* HTML muss scrollbar sein, damit window.scrollY funktioniert */
-html, body {
+html {
+    margin: 0;
+    width: 100%;
+    overflow-x: clip;
+}
+
+body {
     margin: 0;
     width: 100%;
     min-height: 100vh;
-    overflow-x: hidden !important;
-    overflow-y: auto;
+    overflow-x: clip;
+    overflow-y: visible;
     background-color: transparent;
-    font-family: 'Inter';
+    font-family: 'Inter', sans-serif;
     position: relative;
 }
 
