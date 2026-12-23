@@ -143,6 +143,10 @@
 .video-wrapper {
   width: 100%;
   max-width: 1000px; /* Restrict max width so it doesn't get too huge */
+  border-radius: 12px;
+  overflow: hidden;
+  transform: translateZ(0);
+  clip-path: inset(0 round 12px);
   margin: 0 auto;    /* Center it */
 }
 

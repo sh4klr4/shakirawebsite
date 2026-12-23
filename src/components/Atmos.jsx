@@ -41,7 +41,7 @@ const PillVideo = ({ src }) => {
         onPause={() => setIsPlaying(false)}
         onEnded={() => setIsPlaying(false)}
       >
-        <source src={src} type="video/mp4" />
+        <source src={`${src}#t=0.001`} type="video/mp4" />
       </video>
 
       <button
@@ -146,7 +146,7 @@ const AtmosComponent = () => {
               playsInline
               preload="metadata"
             >
-              <source src={functions} type="video/mp4" />
+              <source src={`${functions}#t=0.001`} type="video/mp4" />
             </video>
           </div>
 

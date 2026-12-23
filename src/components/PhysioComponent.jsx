@@ -94,7 +94,7 @@ const PhysioComponent = () => {
               preload="metadata"
               onClick={(e) => e.stopPropagation()}
             >
-               <source src={scrollVideo} type="video/mp4" />
+               <source src={`${scrollVideo}#t=0.001`} type="video/mp4" />
             </video>
           </div>
         </div>

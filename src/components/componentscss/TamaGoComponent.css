@@ -158,7 +158,10 @@
 .tamago-phone-media {
   width: 330px;
   height: auto;
-  border-radius: 34px;
+  border-radius: 48px;
+  overflow: hidden;
+  transform: translateZ(0);
+  clip-path: inset(0 round 48px);
   display: block;
 }
 

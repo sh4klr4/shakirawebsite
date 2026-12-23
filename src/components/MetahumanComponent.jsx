@@ -62,7 +62,7 @@ const MetahumanComponent = () => {
                     preload="metadata"
                     onClick={(e) => e.stopPropagation()}
                 >
-                    <source src={emotionmirror} type="video/mp4" />
+                    <source src={`${emotionmirror}#t=0.001`} type="video/mp4" />
                 </video>
             </div>
             

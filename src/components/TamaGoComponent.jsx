@@ -72,7 +72,7 @@ const TamaGoComponent = () => {
           
           <div className="tamago-cluster-grid">
             <div className="cluster-col col-left">
-              <video src={eggsVideo} type="video/mp4" className="tamago-phone-media" 
+              <video src={`${eggsVideo}#t=0.001`} type="video/mp4" className="tamago-phone-media" 
               autoPlay loop muted playsInline preload="metadata"/>
                 <img src={pixelAnimals} alt="Pixel Animals" className="animals-img" loading="lazy" decoding="async"/>
             </div>
@@ -88,7 +88,7 @@ const TamaGoComponent = () => {
                    <img src={appIcon} alt="App Icon" className="app-icon-img" loading="lazy" decoding="async"/>
                 </div>
                 <div className="asset-bottom">
-                   <video src={startVideo} type="video/mp4" className="tamago-phone-media" 
+                   <video src={`${startVideo}#t=0.001`} type="video/mp4" className="tamago-phone-media" 
                    controls muted playsInline preload="metadata" onClick={(e) => e.stopPropagation()}/>
                 </div>
             </div>
@@ -99,7 +99,7 @@ const TamaGoComponent = () => {
                 <img src={statsUi} alt="Stats Screen 1" className="tamago-phone-media" loading="lazy" decoding="async"/>
              </div>
              <div className="grid-cell centered">
-                <video src={friendVideo} type="video/mp4" className="tamago-phone-media" 
+                <video src={`${friendVideo}#t=0.001`} type="video/mp4" className="tamago-phone-media" 
                 controls muted playsInline preload="metadata" onClick={(e) => e.stopPropagation()}/>
              </div>
              <div className="grid-cell centered">

@@ -85,7 +85,7 @@ const BMWComponent = () => {
                     preload="metadata"
                     onClick={(e) => e.stopPropagation()}
                 >
-                    <source src={carsleeptoawake} type="video/mp4" />
+                    <source src={`${carsleeptoawake}#t=0.001`} type="video/mp4" />
                 </video>
             </div>
 
@@ -110,7 +110,7 @@ const BMWComponent = () => {
                     preload="metadata"
                     onClick={(e) => e.stopPropagation()}
                 >
-                    <source src={carcolor} type="video/mp4" />
+                    <source src={`${carcolor}#t=0.001`} type="video/mp4" />
                 </video>
             </div>
 
@@ -137,7 +137,7 @@ const BMWComponent = () => {
                     preload="metadata"
                     onClick={(e) => e.stopPropagation()}
                 >
-                    <source src={cardrive} type="video/mp4" />
+                    <source src={`${cardrive}#t=0.001`} type="video/mp4" />
                 </video>
             </div>
 
