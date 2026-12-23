@@ -141,7 +141,6 @@
   width: 100%;
   border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
   background: #000;
 }
 
@@ -160,7 +159,6 @@
 .atmos-video-wrapper--pill {
   position: relative;
   border-radius: 999px;
-  box-shadow: none;
   background: transparent;
   cursor: pointer;
 }
@@ -212,7 +210,6 @@
   height: 100%;
   object-fit: cover;
   border-radius: 12px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
   display: block;
 }
 
@@ -343,5 +340,61 @@
   .atmos-download-header {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+/* Keep text & Download button above the negative-margin image boxes */
+.atmos-text-block,
+.atmos-download-section {
+  position: relative;
+  z-index: 1;
+}
+
+/* Widget row (Small, Medium, Large) */
+.atmos-media-grid--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  padding: 0;
+  margin: -3% 0 -1%; /* Pulls out the extra vertical space (top / bottom) */
+  position: relative;
+  z-index: 0;
+  pointer-events: none; /* Prevents tall image boxes from blocking clicks */
+}
+
+.atmos-media-grid--three .atmos-grid-img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  transform: scale(1.25);
+}
+
+/* Make the left (small) pill slightly bigger */
+.atmos-media-grid--three .atmos-grid-img:nth-child(1) {
+  transform: scale(1.42);
+}
+
+/* Shift the middle pill left to even out the gaps */
+.atmos-media-grid--three .atmos-grid-img:nth-child(2) {
+  transform: translateX(-22%) scale(1.25);
+}
+
+/* Anchor the right pill so scaling doesn't clip it against the container edge */
+.atmos-media-grid--three .atmos-grid-img:nth-child(3) {
+  transform-origin: right center;
+  transform: scale(1.25);
+}
+
+/* Reset spacing & transforms when stacked on mobile */
+@media (max-width: 768px) {
+  .atmos-media-grid--three {
+    grid-template-columns: 1fr;
+    margin: 0;
+  }
+
+  .atmos-media-grid--three .atmos-grid-img,
+  .atmos-media-grid--three .atmos-grid-img:nth-child(1),
+  .atmos-media-grid--three .atmos-grid-img:nth-child(2),
+  .atmos-media-grid--three .atmos-grid-img:nth-child(3) {
+    transform: none;
   }
 }

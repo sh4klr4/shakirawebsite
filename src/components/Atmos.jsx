@@ -8,6 +8,9 @@ import suzuki from '../assets/images/codeimages/SuzukiAtmos.mp4';
 import functions from '../assets/images/codeimages/functionsAtmos.mp4';
 import desktopSmall from '../assets/images/codeimages/atmosDesktopSmall.png';
 import desktopLarge from '../assets/images/codeimages/atmosDesktopLarge.png';
+import widgetSmall from '../assets/images/codeimages/atmosWidgetSmall.png';
+import widgetMedium from '../assets/images/codeimages/atmosWidgetMedium.png';
+import widgetLarge from '../assets/images/codeimages/atmosWidgetLarge.png';
 
 const PillVideo = ({ src }) => {
   const videoRef = useRef(null);
@@ -127,11 +130,9 @@ const AtmosComponent = () => {
           <div className="atmos-text-block">
             <p>
               Atmos floats unobtrusively above any workspace without stealing
-              window focus. The frosted-glass pill automatically adapts its
-              contrast and typography to the wallpaper beneath it, while
-              smoothly switching between a compact ferrofluid blob and an
-              expanded now-playing bar with album artwork, live track info, and
-              native playback controls.
+              window focus. Its frosted-glass pill is tuned for clean legibility
+              over any background, combining a live ferrofluid blob with album
+              artwork, track info, and native playback controls on hover.
             </p>
           </div>
 
@@ -150,23 +151,43 @@ const AtmosComponent = () => {
             </video>
           </div>
 
-          {/* 5. Desktop-Bilder nebeneinander */}
-          <div className="atmos-media-grid atmos-media-grid--last">
+  
+
+          
+
+
+          <div className="atmos-text-block">
+            <p>
+              Freely resizable from a subtle corner companion to a full desktop
+              centerpiece. As you scale the pill, the layout adapts
+              automatically — stepping cleanly between the standalone blob,
+              album art, and full track details.
+            </p>
+          </div>
+
+          {/* 5. Widget-Bilder nebeneinander (Small, Medium, Large) */}
+          <div className="atmos-media-grid atmos-media-grid--three atmos-media-grid--last">
             <img
-              src={desktopSmall}
-              alt="Atmos Desktop Small View"
+              src={widgetSmall}
+              alt="Atmos Widget Small View"
               className="atmos-grid-img"
               loading="lazy"
             />
             <img
-              src={desktopLarge}
-              alt="Atmos Desktop Large View"
+              src={widgetMedium}
+              alt="Atmos Widget Medium View"
+              className="atmos-grid-img"
+              loading="lazy"
+            />
+            <img
+              src={widgetLarge}
+              alt="Atmos Widget Large View"
               className="atmos-grid-img"
               loading="lazy"
             />
           </div>
 
-          {/* 4. Download-Bereich (gekürzt) */}
+          {/* 6. Download-Bereich (gekürzt) */}
           <div
             className="atmos-download-section"
             onClick={(e) => e.stopPropagation()}
