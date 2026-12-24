@@ -371,6 +371,7 @@
 /* Make the left (small) pill slightly bigger */
 .atmos-media-grid--three .atmos-grid-img:nth-child(1) {
   transform: scale(1.42);
+  margin-top: 10px;
 }
 
 /* Shift the middle pill left to even out the gaps */
